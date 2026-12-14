@@ -21,7 +21,7 @@
     en: {
       "nav.home": "Home", "nav.about": "About", "nav.menu": "Menu", "nav.shop": "Shop", "nav.contact": "Contact", "nav.basket": "My Basket",
       "hero.pill": "Kirana Delivery Service",
-      "hero.title": "Make healthy<br />life with {fresh}<br />grocery", "hero.fresh": "fresh",
+      "hero.title": "Chalti<br />Firti {fresh}", "hero.fresh": "Dukan",
       "hero.lead": "Your neighbourhood kirana, now on wheels. Hemani Tradelinks brings rations, masala, stove parts, tools and daily essentials straight to you — fresh, honest and on time.",
       "hero.cta": "Shop Now",
       "how.1": "Add items to your basket", "how.2": "Choose size and quantity", "how.3": "Send your order on WhatsApp",
@@ -49,7 +49,7 @@
     hi: {
       "nav.home": "होम", "nav.about": "हमारे बारे में", "nav.menu": "मेनू", "nav.shop": "दुकान", "nav.contact": "संपर्क", "nav.basket": "मेरी टोकरी",
       "hero.pill": "किराना होम डिलीवरी",
-      "hero.title": "{fresh} राशन,<br />सेहतमंद<br />ज़िंदगी", "hero.fresh": "ताज़ा",
+      "hero.title": "चलती<br />फिरती {fresh}", "hero.fresh": "दुकान",
       "hero.lead": "आपकी अपनी किराना दुकान, अब पहियों पर। हेमानी ट्रेडलिंक्स राशन, मसाले, स्टोव का सामान, औज़ार और रोज़ की ज़रूरत की चीज़ें सीधे आप तक पहुँचाता है।",
       "hero.cta": "सामान चुनें",
       "how.1": "सामान टोकरी में डालें", "how.2": "साइज़ और मात्रा चुनें", "how.3": "WhatsApp पर ऑर्डर भेजें",
@@ -77,7 +77,7 @@
     gu: {
       "nav.home": "હોમ", "nav.about": "અમારા વિશે", "nav.menu": "મેનુ", "nav.shop": "દુકાન", "nav.contact": "સંપર્ક", "nav.basket": "મારી ટોપલી",
       "hero.pill": "કરિયાણા હોમ ડિલિવરી",
-      "hero.title": "{fresh} કરિયાણું,<br />તંદુરસ્ત<br />જીવન", "hero.fresh": "તાજું",
+      "hero.title": "ચાલતી<br />ફરતી {fresh}", "hero.fresh": "દુકાન",
       "hero.lead": "તમારી પોતાની કરિયાણાની દુકાન, હવે પૈડાં પર. હેમાની ટ્રેડલિંક્સ રાશન, મસાલા, સ્ટવનો સામાન, ઓજારો અને રોજિંદી જરૂરિયાતની વસ્તુઓ સીધી તમારા સુધી પહોંચાડે છે.",
       "hero.cta": "સામાન પસંદ કરો",
       "how.1": "સામાન ટોપલીમાં ઉમેરો", "how.2": "સાઇઝ અને જથ્થો પસંદ કરો", "how.3": "WhatsApp પર ઓર્ડર મોકલો",
