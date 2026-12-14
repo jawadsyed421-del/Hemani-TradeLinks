@@ -23,12 +23,18 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), bad ? 4500 : 2200);
   }
   async function api(path, method = "GET", body) {
-    const res = await fetch(path, {
-      method, credentials: "same-origin",
-      headers: body ? { "Content-Type": "application/json" } : {},
-      body: body ? JSON.stringify(body) : undefined,
-    });
-    const out = await res.json().catch(() => ({}));
+    let res;
+    try {
+      res = await fetch(path, {
+        method, credentials: "same-origin",
+        headers: body ? { "Content-Type": "application/json" } : {},
+        body: body ? JSON.stringify(body) : undefined,
+      });
+    } catch (e) {
+      throw new Error("Can't reach the admin server. Start it with: node server.js");
+    }
+    const out = await res.json().catch(() => null);
+    if (!out) throw new Error("The admin server isn't running here. Start it with \"node server.js\", then open http://localhost:5500/admin");
     if (res.status === 401 && path !== "/api/login") { showLogin(); throw new Error("Please log in again."); }
     if (!res.ok) throw new Error(out.error || "Something went wrong.");
     return out;
