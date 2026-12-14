@@ -3,3 +3,8 @@
 # automatic catalog backups
 data/backups/
 node_modules/
+
+# local settings (Vercel uses its own Environment Variables)
+.env.*
+.vercel/
+.env.example

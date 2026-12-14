@@ -1,0 +1,7 @@
+{
+  "name": "hemani-tradelinks",
+  "private": true,
+  "description": "Hemani Tradelinks kirana shop with WhatsApp ordering and admin panel",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

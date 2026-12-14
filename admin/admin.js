@@ -16,6 +16,7 @@
     for (const c of [].concat(kids)) if (c) n.append(c);
     return n;
   }
+  const imgSrc = (v) => (/^https:\/\//.test(v) ? v : "/" + v);
   let toastTimer;
   function toast(msg, bad) {
     const t = $("toast");
@@ -46,7 +47,7 @@
   function showLogin() { $("appView").hidden = true; $("loginView").hidden = false; $("user").focus(); }
   async function showApp() {
     $("loginView").hidden = true; $("appView").hidden = false;
-    const res = await fetch("/data/catalog.json", { cache: "no-store" });
+    const res = await fetch("/api/catalog", { cache: "no-store" });
     data = await res.json();
     savedJSON = JSON.stringify(data);
     changed.clear();
@@ -124,14 +125,14 @@
       const dataUrl = await resize(file);
       const out = await api("/api/upload", "POST", { dataUrl });
       obj[key] = out.path;
-      thumb.style.backgroundImage = `url("/${out.path}")`; thumb.textContent = "";
+      thumb.style.backgroundImage = `url("${imgSrc(out.path)}")`; thumb.textContent = "";
       markChanged(pid); toast("Photo uploaded. Press Save changes to keep it.");
     } catch (err) { toast(err.message, true); }
     thumb.classList.remove("busy");
   }
   function thumbFor(obj, key, pid) {
     const t = el("button", { class: "thumb", type: "button", title: "Upload / change photo", "aria-label": "Upload or change photo" });
-    if (obj[key]) t.style.backgroundImage = `url("/${obj[key]}")`; else t.textContent = "+ Photo";
+    if (obj[key]) t.style.backgroundImage = `url("${imgSrc(obj[key])}")`; else t.textContent = "+ Photo";
     t.addEventListener("click", () => uploadInto(obj, key, t, pid));
     return t;
   }

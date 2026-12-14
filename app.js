@@ -6,7 +6,7 @@
   /* ---------- load the catalog (edited from /admin) ---------- */
   let PRODUCTS = [], SECTIONS = [];
   try {
-    const res = await fetch("data/catalog.json", { cache: "no-store" });
+    const res = await fetch("/api/catalog", { cache: "no-store" });
     const data = await res.json();
     PRODUCTS = data.products || [];
     SECTIONS = data.sections || [];
