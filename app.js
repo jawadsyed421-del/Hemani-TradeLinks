@@ -26,7 +26,7 @@
       "hero.cta": "Shop Now",
       "how.1": "Add items to your basket", "how.2": "Choose size and quantity", "how.3": "Send your order on WhatsApp",
       "card.fresh": "100% Fresh", "card.fresh2": "Quality checked daily", "card.fast": "Fast Delivery", "card.fast2": "Dukan at your doorstep",
-      "shop.pill": "Our Dukan", "shop.title": "Choose your items", "shop.sub": "Pick a size, add to your basket and send it on WhatsApp. Sajju Bhai confirms the final price and delivery.",
+      "shop.pill": "Our Dukan", "shop.title": "Choose your items", "shop.sub": "Pick a size, add to your basket and send it on WhatsApp. We confirm the final price and delivery.",
       "shop.search": "Search onion, dal, tel…", "shop.empty": "No items match your search.",
       "shop.sections": "Shop by section", "shop.hint": "Tap a section to open it. Tap more than one to see them together.",
       "shop.showing": "Showing", "shop.clear": "Show all", "shop.items": "items",
@@ -42,7 +42,10 @@
       "form.addr": "Delivery address / location", "form.addrPh": "House / jetty / area, landmark",
       "form.note": "Note", "form.notePh": "e.g. deliver after 5 pm", "form.opt": "(optional)",
       "form.send": "Send Order on WhatsApp",
-      "form.fine": "Your order goes to <b>Sajju Bhai</b> on WhatsApp (+91 70216 20198). He confirms the final price and delivery.",
+      "form.fine": "Your order goes to <b>both</b> our WhatsApp numbers ({nums}). We confirm the final price and delivery.",
+      "wa.step1": "Step 1 done — order opened for {n1}.", "wa.step2": "Now also send it to our second number so we don't miss it:",
+      "wa.send2": "Also send to {n2}", "wa.again": "Open the first number again", "wa.done": "Sent to both numbers. Thank you!",
+      "wa.new": "Start a new order", "wa.btn1": "Send Order on WhatsApp", "wa.steps": "Your order goes to both numbers in 2 quick taps.",
       "add": "Add", "added": "added to basket", "ask": "Price on WhatsApp", "per": "per", "size": "Choose size / type",
       "items": (n) => `${n} item${n === 1 ? "" : "s"}`,
     },
@@ -54,7 +57,7 @@
       "hero.cta": "सामान चुनें",
       "how.1": "सामान टोकरी में डालें", "how.2": "साइज़ और मात्रा चुनें", "how.3": "WhatsApp पर ऑर्डर भेजें",
       "card.fresh": "100% ताज़ा", "card.fresh2": "रोज़ जाँच के साथ", "card.fast": "जल्दी डिलीवरी", "card.fast2": "दुकान आपके दरवाज़े पर",
-      "shop.pill": "हमारी दुकान", "shop.title": "अपना सामान चुनें", "shop.sub": "साइज़ चुनें, टोकरी में डालें और WhatsApp पर भेजें। सज्जू भाई आख़िरी दाम और डिलीवरी बताएँगे।",
+      "shop.pill": "हमारी दुकान", "shop.title": "अपना सामान चुनें", "shop.sub": "साइज़ चुनें, टोकरी में डालें और WhatsApp पर भेजें। हम आख़िरी दाम और डिलीवरी बताएँगे।",
       "shop.search": "प्याज़, दाल, तेल खोजें…", "shop.empty": "कोई सामान नहीं मिला।",
       "shop.sections": "विभाग के अनुसार ख़रीदें", "shop.hint": "किसी विभाग पर टैप करें। एक से ज़्यादा चुन सकते हैं।",
       "shop.showing": "दिखा रहे हैं", "shop.clear": "सब दिखाएँ", "shop.items": "सामान",
@@ -70,7 +73,10 @@
       "form.addr": "डिलीवरी का पता / जगह", "form.addrPh": "घर / जेट्टी / इलाका, निशानी",
       "form.note": "नोट", "form.notePh": "जैसे: शाम 5 बजे के बाद", "form.opt": "(वैकल्पिक)",
       "form.send": "WhatsApp पर ऑर्डर भेजें",
-      "form.fine": "आपका ऑर्डर <b>सज्जू भाई</b> के WhatsApp (+91 70216 20198) पर जाएगा। आख़िरी दाम और डिलीवरी वही बताएँगे।",
+      "form.fine": "आपका ऑर्डर हमारे <b>दोनों</b> WhatsApp नंबरों ({nums}) पर जाएगा। आख़िरी दाम और डिलीवरी हम बताएँगे।",
+      "wa.step1": "पहला कदम पूरा — {n1} के लिए ऑर्डर खुल गया।", "wa.step2": "अब यही ऑर्डर हमारे दूसरे नंबर पर भी भेजें ताकि कोई ऑर्डर छूटे नहीं:",
+      "wa.send2": "{n2} पर भी भेजें", "wa.again": "पहला नंबर फिर से खोलें", "wa.done": "दोनों नंबरों पर भेज दिया। धन्यवाद!",
+      "wa.new": "नया ऑर्डर शुरू करें", "wa.btn1": "WhatsApp पर ऑर्डर भेजें", "wa.steps": "आपका ऑर्डर 2 टैप में दोनों नंबरों पर जाएगा।",
       "add": "डालें", "added": "टोकरी में डाला", "ask": "दाम WhatsApp पर", "per": "प्रति", "size": "साइज़ / प्रकार चुनें",
       "items": (n) => `${n} सामान`,
     },
@@ -82,7 +88,7 @@
       "hero.cta": "સામાન પસંદ કરો",
       "how.1": "સામાન ટોપલીમાં ઉમેરો", "how.2": "સાઇઝ અને જથ્થો પસંદ કરો", "how.3": "WhatsApp પર ઓર્ડર મોકલો",
       "card.fresh": "100% તાજું", "card.fresh2": "રોજ તપાસેલું", "card.fast": "ઝડપી ડિલિવરી", "card.fast2": "દુકાન તમારા બારણે",
-      "shop.pill": "અમારી દુકાન", "shop.title": "તમારો સામાન પસંદ કરો", "shop.sub": "સાઇઝ પસંદ કરો, ટોપલીમાં ઉમેરો અને WhatsApp પર મોકલો. સજ્જુ ભાઈ છેલ્લો ભાવ અને ડિલિવરી જણાવશે.",
+      "shop.pill": "અમારી દુકાન", "shop.title": "તમારો સામાન પસંદ કરો", "shop.sub": "સાઇઝ પસંદ કરો, ટોપલીમાં ઉમેરો અને WhatsApp પર મોકલો. અમે છેલ્લો ભાવ અને ડિલિવરી જણાવીશું.",
       "shop.search": "કાંદા, દાળ, તેલ શોધો…", "shop.empty": "કોઈ સામાન મળ્યો નહીં.",
       "shop.sections": "વિભાગ પ્રમાણે ખરીદો", "shop.hint": "વિભાગ પર ટેપ કરો. એકથી વધુ પસંદ કરી શકો છો.",
       "shop.showing": "બતાવીએ છીએ", "shop.clear": "બધું બતાવો", "shop.items": "વસ્તુ",
@@ -98,7 +104,10 @@
       "form.addr": "ડિલિવરીનું સરનામું / જગ્યા", "form.addrPh": "ઘર / જેટી / વિસ્તાર, નિશાની",
       "form.note": "નોંધ", "form.notePh": "દા.ત. સાંજે 5 પછી", "form.opt": "(વૈકલ્પિક)",
       "form.send": "WhatsApp પર ઓર્ડર મોકલો",
-      "form.fine": "તમારો ઓર્ડર <b>સજ્જુ ભાઈ</b> ના WhatsApp (+91 70216 20198) પર જશે. છેલ્લો ભાવ અને ડિલિવરી એ જ જણાવશે.",
+      "form.fine": "તમારો ઓર્ડર અમારા <b>બંને</b> WhatsApp નંબર ({nums}) પર જશે. છેલ્લો ભાવ અને ડિલિવરી અમે જણાવીશું.",
+      "wa.step1": "પહેલું પગલું પૂરું — {n1} માટે ઓર્ડર ખૂલી ગયો.", "wa.step2": "હવે આ જ ઓર્ડર અમારા બીજા નંબર પર પણ મોકલો જેથી ઓર્ડર ચૂકી ન જવાય:",
+      "wa.send2": "{n2} પર પણ મોકલો", "wa.again": "પહેલો નંબર ફરી ખોલો", "wa.done": "બંને નંબર પર મોકલી દીધું. આભાર!",
+      "wa.new": "નવો ઓર્ડર શરૂ કરો", "wa.btn1": "WhatsApp પર ઓર્ડર મોકલો", "wa.steps": "તમારો ઓર્ડર 2 ટેપમાં બંને નંબર પર જશે.",
       "add": "ઉમેરો", "added": "ટોપલીમાં ઉમેર્યું", "ask": "ભાવ WhatsApp પર", "per": "દીઠ", "size": "સાઇઝ / પ્રકાર પસંદ કરો",
       "items": (n) => `${n} વસ્તુ`,
     },
@@ -119,6 +128,9 @@
   const nm = (x) => (x.name && (x.name[lang] || x.name.en)) || "";
   const otherNames = (p) => ["en", "hi", "gu"].filter((l) => l !== lang).map((l) => p.name[l]).filter(Boolean).join(" · ");
   const keyOf = (id, oi) => `${id}:${oi}`;
+  const NUMS = (typeof WHATSAPP_NUMBERS !== "undefined" && WHATSAPP_NUMBERS.length ? WHATSAPP_NUMBERS : [WHATSAPP_NUMBER]).filter(Boolean);
+  const pretty = (n) => { const d = String(n).replace(/\D/g, ""); const l = d.slice(-10); return `+${d.slice(0, d.length - 10)} ${l.slice(0, 5)} ${l.slice(5)}`; };
+  const fill = (str) => str.replace("{nums}", NUMS.map(pretty).join(" & ")).replace("{n1}", pretty(NUMS[0] || "")).replace("{n2}", pretty(NUMS[1] || ""));
   const parseKey = (k) => { const [id, oi] = k.split(":"); return { p: byId[id], o: byId[id] && byId[id].options[+oi], oi: +oi }; };
   const src = (v) => (!v || /^https?:\/\//.test(v) || v.startsWith("/") ? v : "/" + v);
   const productImg = (p, oi) => (p.options[oi] && p.options[oi].img) || (p.options.find((o) => o.img) || {}).img || "";
@@ -151,14 +163,14 @@
   /* ---------- language ---------- */
   function applyLang() {
     document.documentElement.lang = lang;
-    document.querySelectorAll("[data-i18n]").forEach((el) => { el.innerHTML = t(el.dataset.i18n); });
+    document.querySelectorAll("[data-i18n]").forEach((el) => { el.innerHTML = fill(t(el.dataset.i18n)); });
     document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
     $("heroTitle").innerHTML = t("hero.title").replace("{fresh}", `<span class="fresh">${t("hero.fresh")}${UNDERLINE}</span>`);
     document.querySelectorAll("#langSwitch [data-lang]").forEach((b) => {
       b.classList.toggle("on", b.dataset.lang === lang);
       b.setAttribute("aria-pressed", b.dataset.lang === lang);
     });
-    renderDropdown(); renderHome(); renderShop(); renderCart();
+    renderDropdown(); renderHome(); renderShop(); renderCart(); renderSteps();
   }
 
   /* ---------- Shop dropdown in the menu ---------- */
@@ -296,7 +308,7 @@
     $("basketCount").hidden = n === 0;
     $("basketCount").textContent = n;
     $("cartEmpty").hidden = n > 0;
-    $("orderForm").hidden = n === 0;
+    $("orderForm").hidden = n === 0 || !!sending;
     $("totalItems").textContent = t("items")(n);
     const { sum, unpriced } = totals();
     $("estRow").hidden = !SHOW_ESTIMATED_TOTAL;
@@ -313,6 +325,28 @@
         <button class="remove" data-remove="${k}" aria-label="Remove">✕</button>
       </li>`;
     }).join("");
+  }
+
+  /* ---------- two-step WhatsApp send (one link can only open one number) ---------- */
+  let sending = null; // { urls: [...], done: bool } while the customer is sending to both numbers
+  function renderSteps() {
+    const on = !!sending;
+    $("sendSteps").hidden = !on;
+    if (!on) return;
+    $("orderForm").hidden = true;
+    $("step1Msg").textContent = fill(t("wa.step1"));
+    const two = sending.urls.length > 1;
+    $("step2Box").hidden = !two || sending.done;
+    $("doneBox").hidden = two && !sending.done;
+    if (two) {
+      $("step2Msg").textContent = t("wa.step2");
+      $("send2").href = sending.urls[1];
+      $("send2Label").textContent = fill(t("wa.send2"));
+    }
+    $("sendAgain").href = sending.urls[0];
+    $("sendAgain").textContent = t("wa.again");
+    $("doneMsg").textContent = t("wa.done");
+    $("newOrder").textContent = t("wa.new");
   }
 
   /* ---------- open / close ---------- */
@@ -415,8 +449,17 @@
       "Please confirm the final price and delivery time.",
     ].filter((x) => x !== null);
 
-    if (!WHATSAPP_NUMBER) { toast("WhatsApp number not set (products.js)"); return; }
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener");
+    if (!NUMS.length) { toast("WhatsApp number not set (products.js)"); return; }
+    const text = encodeURIComponent(lines.join("\n"));
+    const urls = NUMS.map((n) => `https://wa.me/${String(n).replace(/\D/g, "")}?text=${text}`);
+    sending = { urls, done: false };
+    renderSteps();
+    window.open(urls[0], "_blank", "noopener");
+  });
+  $("send2").addEventListener("click", () => { if (sending) { sending.done = true; setTimeout(renderSteps, 300); } });
+  $("newOrder").addEventListener("click", () => {
+    sending = null; cart = {}; save();
+    renderSteps(); renderCart(); renderGrid(); closeDrawer();
   });
 
   applyLang();

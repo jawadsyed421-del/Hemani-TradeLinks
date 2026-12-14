@@ -5,8 +5,10 @@
    data/catalog.json and is edited from the admin page at /admin.
    ========================================================= */
 
-const WHATSAPP_NUMBER = "917021620198"; // Sajju Bhai — all orders go here
-const WHATSAPP_NAME = "Sajju Bhai";
+// Every order is sent to BOTH numbers (customer taps Send, then "Also send to" the second one).
+// Format: country code + number, no "+" or spaces.
+const WHATSAPP_NUMBERS = ["918080870786", "917985180852"];
+const WHATSAPP_NUMBER = WHATSAPP_NUMBERS[0]; // main number (used for the footer link)
 const SHOW_ESTIMATED_TOTAL = true;     // false = hide the rupee total in the basket and message
 
 const LANGS = { en: "English", hi: "हिंदी", gu: "ગુજરાતી" };

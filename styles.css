@@ -549,3 +549,91 @@ html.is-shop .frame { min-height: 100vh; }
   .nav .burger { grid-row: 1; grid-column: 3; }
   .menu { top: 118px; }
 }
+
+/* ---------- hero: shopping trolley ---------- */
+.trolley {
+  position: absolute; width: 760px; height: auto; right: -70px; top: 50%;
+  transform: translateY(-50%);
+  animation: roll-in 1.3s cubic-bezier(.2,.8,.2,1) both;
+}
+.trolley .wheel { transform-box: fill-box; transform-origin: center; animation: wheel-spin 1.3s cubic-bezier(.2,.8,.2,1) both; }
+.trolley .speed { animation: speed-fade 1.6s ease-out both; }
+.trolley-body { animation: trolley-bob 4s ease-in-out 1.3s infinite; transform-box: fill-box; transform-origin: bottom center; }
+@keyframes roll-in { from { opacity: 0; transform: translate(40%, -50%); } to { opacity: 1; transform: translate(0, -50%); } }
+@keyframes wheel-spin { from { transform: rotate(-540deg); } to { transform: rotate(0); } }
+@keyframes speed-fade { 0% { opacity: 0; } 40% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes trolley-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@media (max-width: 1100px) { .trolley { width: 640px; right: -80px; } }
+@media (max-width: 860px) {
+  .trolley { width: min(560px, 112vw); right: 50%; transform: translate(50%, -50%); animation-name: roll-in-m; }
+  @keyframes roll-in-m { from { opacity: 0; transform: translate(90%, -50%); } to { opacity: 1; transform: translate(50%, -50%); } }
+  .hero-visual { min-height: min(470px, 96vw); }
+  .fresh-card { top: 4%; left: 4%; }
+  .delivery-card { bottom: 4%; left: auto; right: 4%; }
+}
+@media (prefers-reduced-motion: reduce) { .trolley, .trolley * { animation: none !important; } }
+.trolley { width: 690px; right: -10px; }
+.hero-visual .fresh-card { top: 12%; left: 0; }
+.hero-visual .delivery-card { bottom: 6%; left: -4%; }
+@media (max-width: 1100px) { .trolley { width: 580px; right: -30px; } }
+@media (max-width: 860px) {
+  .trolley { width: min(540px, 108vw); right: 50%; }
+  .hero-visual .fresh-card { top: 3%; left: 4%; }
+  .hero-visual .delivery-card { bottom: 3%; left: auto; right: 4%; }
+}
+.trolley { right: 24px; }
+@media (max-width: 1100px) { .trolley { right: 0; } }
+@media (max-width: 860px) { .trolley { right: 50%; } }
+@media (max-width: 860px) {
+  .hero-visual { min-height: calc(min(470px, 92vw) + 76px); }
+  .trolley { top: calc(50% - 38px); }
+  .hero-visual .float-card { padding: 8px 12px 8px 8px; gap: 8px; border-radius: 14px; }
+  .hero-visual .float-card .ic { width: 32px; height: 32px; border-radius: 9px; }
+  .hero-visual .float-card .ic svg { width: 18px; height: 18px; }
+  .hero-visual .float-card b { font-size: 13px; }
+  .hero-visual .float-card small { font-size: 10.5px; }
+  .hero-visual .fresh-card { top: auto; bottom: 8px; left: 4%; }
+  .hero-visual .delivery-card { bottom: 8px; right: 4%; left: auto; }
+}
+@media (max-width: 860px) {
+  .hero-visual .float-card { width: calc(46% - 6px); max-width: 220px; }
+  .hero-visual .float-card small { display: block; line-height: 1.25; }
+}
+
+/* ---------- two-step WhatsApp send ---------- */
+.wa-steps { font-size: 12.5px; color: var(--muted); text-align: center; margin-bottom: -2px; }
+.send-steps { padding: 18px 22px 22px; border-top: 1px solid #f1ece9; background: #fffaf6; display: flex; flex-direction: column; gap: 12px; }
+.send-steps .step { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.send-steps .dot { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; background: #fff0e5; color: var(--orange); }
+.send-steps .ok .dot { background: #e6f4ea; color: var(--green); }
+.send-steps #step2Box { display: flex; flex-direction: column; gap: 10px; }
+.send-steps #step2Box[hidden], .send-steps #doneBox[hidden] { display: none; }
+.send-steps .btn-wa { text-decoration: none; justify-content: center; animation: pulse-wa 1.6s ease-in-out 3; }
+.send-steps .again { font-size: 12.5px; color: var(--muted); text-align: center; text-decoration: underline; }
+.send-steps .done { font-weight: 800; color: var(--green); font-size: 15px; text-align: center; }
+.send-steps #doneBox { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
+.send-steps #newOrder { justify-content: center; }
+@keyframes pulse-wa { 0%,100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+
+/* ---------- hero: trolley photo ---------- */
+.hero-photo {
+  position: absolute; top: 50%; right: 0;
+  width: calc(100% - 40px); max-width: 680px; aspect-ratio: 4 / 3; height: auto;
+  object-fit: cover; object-position: 66% 60%;
+  border-radius: 32px;
+  box-shadow: 0 30px 60px -24px rgba(60, 30, 10, .45);
+  transform: translateY(-50%);
+  animation: photo-in 1s cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes photo-in { from { opacity: 0; transform: translate(6%, -50%) scale(.96); } to { opacity: 1; transform: translate(0, -50%) scale(1); } }
+.hero-visual .fresh-card { top: 14%; left: 0; }
+.hero-visual .delivery-card { bottom: 14%; left: -2%; }
+@media (max-width: 860px) {
+  .hero-visual { min-height: 0; padding: 0 20px 84px; }
+  .hero-photo { position: relative; top: auto; right: auto; width: 100%; max-width: none; transform: none; border-radius: 24px; animation-name: photo-in-m; }
+  @keyframes photo-in-m { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+  .hero-visual .fresh-card { top: auto; bottom: 8px; left: 20px; }
+  .hero-visual .delivery-card { bottom: 8px; right: 20px; left: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-photo { animation: none; } }
+@media (min-width: 861px) { .hero-photo { right: 48px; width: calc(100% - 72px); } }
