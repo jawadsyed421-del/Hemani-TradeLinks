@@ -1,0 +1,1904 @@
+{
+ "updatedAt": "2026-12-14T05:57:56.684Z",
+ "sections": [
+  {
+   "id": "veg",
+   "img": "assets/products/p1.jpg",
+   "name": {
+    "en": "Vegetables",
+    "hi": "सब्ज़ी",
+    "gu": "શાકભાજી"
+   }
+  },
+  {
+   "id": "grain",
+   "img": "assets/products/p50.jpg",
+   "name": {
+    "en": "Rice, Atta & Snacks",
+    "hi": "चावल, आटा, नाश्ता",
+    "gu": "ચોખા, લોટ, નાસ્તો"
+   }
+  },
+  {
+   "id": "dal",
+   "img": "assets/products/p12.jpg",
+   "name": {
+    "en": "Dal & Pulses",
+    "hi": "दाल और कठोल",
+    "gu": "દાળ અને કઠોળ"
+   }
+  },
+  {
+   "id": "oil",
+   "img": "assets/products/p44.jpg",
+   "name": {
+    "en": "Oil, Ghee, Sugar & Salt",
+    "hi": "तेल, घी, चीनी, नमक",
+    "gu": "તેલ, ઘી, સાકર, મીઠું"
+   }
+  },
+  {
+   "id": "tea",
+   "img": "assets/products/p4.jpg",
+   "name": {
+    "en": "Tea, Milk & Water",
+    "hi": "चाय, दूध, पानी",
+    "gu": "ચા, દૂધ, પાણી"
+   }
+  },
+  {
+   "id": "masala",
+   "img": "assets/products/p8.jpg",
+   "name": {
+    "en": "Masala & Spices",
+    "hi": "मसाले",
+    "gu": "મસાલા"
+   }
+  },
+  {
+   "id": "home",
+   "img": "assets/products/p29.jpg",
+   "name": {
+    "en": "Cleaning & Personal Care",
+    "hi": "सफ़ाई और ज़रूरी",
+    "gu": "સફાઈ અને જરૂરી"
+   }
+  },
+  {
+   "id": "kitchen",
+   "img": "assets/products/p76.jpg",
+   "name": {
+    "en": "Kitchen Utensils",
+    "hi": "रसोई के बर्तन",
+    "gu": "રસોડાનાં વાસણ"
+   }
+  },
+  {
+   "id": "stove",
+   "img": "assets/products/p61.jpg",
+   "name": {
+    "en": "Stove Parts",
+    "hi": "स्टोव का सामान",
+    "gu": "સ્ટવનો સામાન"
+   }
+  },
+  {
+   "id": "tools",
+   "img": "assets/products/p55.jpg",
+   "name": {
+    "en": "Tools & Hardware",
+    "hi": "औज़ार और हार्डवेयर",
+    "gu": "ઓજારો અને હાર્ડવેર"
+   }
+  },
+  {
+   "id": "puja",
+   "img": "assets/products/p40.jpg",
+   "name": {
+    "en": "Puja Items",
+    "hi": "पूजा सामग्री",
+    "gu": "પૂજા સામગ્રી"
+   }
+  },
+  {
+   "id": "tobacco",
+   "img": "assets/products/p70.jpg",
+   "name": {
+    "en": "Beedi & Tobacco",
+    "hi": "बीड़ी, तंबाकू",
+    "gu": "બીડી, તંબાકુ"
+   }
+  }
+ ],
+ "products": [
+  {
+   "id": "onion",
+   "cat": "veg",
+   "emoji": "🧅",
+   "name": {
+    "en": "Onion",
+    "hi": "प्याज़ (कांदा)",
+    "gu": "કાંદા"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 50,
+     "unit": "kg",
+     "step": 0.5,
+     "img": "assets/products/p1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "potato",
+   "cat": "veg",
+   "emoji": "🥔",
+   "name": {
+    "en": "Potato",
+    "hi": "आलू (बटाटा)",
+    "gu": "બટાટા"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 30,
+     "unit": "kg",
+     "step": 0.5,
+     "img": "assets/products/p2.jpg"
+    }
+   ]
+  },
+  {
+   "id": "garlic",
+   "cat": "veg",
+   "emoji": "🧄",
+   "name": {
+    "en": "Garlic",
+    "hi": "लहसुन (लसूण)",
+    "gu": "લસણ"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 280,
+     "unit": "kg",
+     "step": 0.5,
+     "img": "assets/products/p85.jpg"
+    }
+   ]
+  },
+  {
+   "id": "coconut",
+   "cat": "veg",
+   "emoji": "🥥",
+   "name": {
+    "en": "Coconut",
+    "hi": "नारियल (नारळ)",
+    "gu": "નારિયેળ"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": 40,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p86.jpg"
+    }
+   ]
+  },
+  {
+   "id": "rice",
+   "cat": "grain",
+   "emoji": "🍚",
+   "name": {
+    "en": "Rice",
+    "hi": "चावल (तांदूळ)",
+    "gu": "ચોખા"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 45,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p51.jpg"
+    }
+   ]
+  },
+  {
+   "id": "atta",
+   "cat": "grain",
+   "emoji": "🌾",
+   "name": {
+    "en": "Wheat Flour (Atta)",
+    "hi": "गेहूँ का आटा (गहू पीठ)",
+    "gu": "ઘઉંનો લોટ"
+   },
+   "options": [
+    {
+     "label": "Heera Moti",
+     "price": 42,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p50.jpg"
+    }
+   ]
+  },
+  {
+   "id": "rava",
+   "cat": "grain",
+   "emoji": "🥣",
+   "name": {
+    "en": "Rava / Sooji",
+    "hi": "रवा / सूजी",
+    "gu": "રવો"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 50,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p23.jpg"
+    }
+   ]
+  },
+  {
+   "id": "poha",
+   "cat": "grain",
+   "emoji": "🍘",
+   "name": {
+    "en": "Poha (Flattened Rice)",
+    "hi": "पोहा",
+    "gu": "પૌંઆ"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": null,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p108.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sev",
+   "cat": "grain",
+   "emoji": "🍜",
+   "name": {
+    "en": "Sev / Vermicelli",
+    "hi": "सेवई (शेवया)",
+    "gu": "સેવ"
+   },
+   "options": [
+    {
+     "label": "1 packet",
+     "price": 60,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p19.jpg"
+    }
+   ]
+  },
+  {
+   "id": "biscuit",
+   "cat": "grain",
+   "emoji": "🍪",
+   "name": {
+    "en": "Biscuits",
+    "hi": "बिस्किट",
+    "gu": "બિસ્કીટ"
+   },
+   "options": [
+    {
+     "label": "Krackjack box",
+     "price": 700,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p54.jpg"
+    },
+    {
+     "label": "Parle-G",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p106.jpg"
+    },
+    {
+     "label": "20-20 Cashew",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p107.jpg"
+    }
+   ]
+  },
+  {
+   "id": "papad",
+   "cat": "grain",
+   "emoji": "🫓",
+   "name": {
+    "en": "Udad Papad",
+    "hi": "उड़द पापड़",
+    "gu": "અડદ પાપડ"
+   },
+   "options": [
+    {
+     "label": "Lijjat 200 g",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p21.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pickle",
+   "cat": "grain",
+   "emoji": "🫙",
+   "name": {
+    "en": "Pickle (Achar)",
+    "hi": "अचार (लोणचे)",
+    "gu": "અથાણું"
+   },
+   "options": [
+    {
+     "label": "500 g jar",
+     "price": 80,
+     "unit": "jar",
+     "step": 1,
+     "img": "assets/products/p24.jpg"
+    }
+   ]
+  },
+  {
+   "id": "jaggery",
+   "cat": "grain",
+   "emoji": "🟫",
+   "name": {
+    "en": "Jaggery (Gud)",
+    "hi": "गुड़",
+    "gu": "ગોળ"
+   },
+   "options": [
+    {
+     "label": "Kesar Desi Gud",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p22.jpg"
+    }
+   ]
+  },
+  {
+   "id": "toordal",
+   "cat": "dal",
+   "emoji": "🟡",
+   "name": {
+    "en": "Toor Dal",
+    "hi": "तूर दाल",
+    "gu": "તુવેર દાળ"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 140,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "moongdal",
+   "cat": "dal",
+   "emoji": "🟢",
+   "name": {
+    "en": "Moong Dal",
+    "hi": "मूंग दाल",
+    "gu": "મગની દાળ"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 130,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p12.jpg"
+    }
+   ]
+  },
+  {
+   "id": "chanadal",
+   "cat": "dal",
+   "emoji": "🟠",
+   "name": {
+    "en": "Chana Dal",
+    "hi": "चना दाल",
+    "gu": "ચણાની દાળ"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 110,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p11.jpg"
+    }
+   ]
+  },
+  {
+   "id": "valdal",
+   "cat": "dal",
+   "emoji": "🫘",
+   "name": {
+    "en": "Val Dal (Field Bean Dal)",
+    "hi": "वाल दाल (पावटा दाल)",
+    "gu": "વાલની દાળ"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 180,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p14.jpg"
+    }
+   ]
+  },
+  {
+   "id": "moong",
+   "cat": "dal",
+   "emoji": "🫛",
+   "name": {
+    "en": "Whole Moong (Green Gram)",
+    "hi": "साबुत मूंग",
+    "gu": "મગ"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 120,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p13.jpg"
+    }
+   ]
+  },
+  {
+   "id": "vatana",
+   "cat": "dal",
+   "emoji": "⚪",
+   "name": {
+    "en": "Dried Peas (Vatana)",
+    "hi": "सूखे मटर (वाटाणा)",
+    "gu": "વટાણા"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 140,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p15.jpg"
+    }
+   ]
+  },
+  {
+   "id": "chana",
+   "cat": "dal",
+   "emoji": "🧆",
+   "name": {
+    "en": "Chana (Chickpeas)",
+    "hi": "चना",
+    "gu": "ચણા"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 140,
+     "unit": "kg",
+     "step": 1,
+     "img": ""
+    }
+   ]
+  },
+  {
+   "id": "chawli",
+   "cat": "dal",
+   "emoji": "🤎",
+   "name": {
+    "en": "Chawli (Black-eyed Beans)",
+    "hi": "चवली / लोबिया",
+    "gu": "ચોળા"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 110,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p16.jpg"
+    }
+   ]
+  },
+  {
+   "id": "oil",
+   "cat": "oil",
+   "emoji": "🛢️",
+   "name": {
+    "en": "Cooking Oil",
+    "hi": "खाने का तेल",
+    "gu": "તેલ"
+   },
+   "options": [
+    {
+     "label": "Sunflower 1 L pouch",
+     "price": 170,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p44.jpg"
+    },
+    {
+     "label": "Sunflower 5 L can",
+     "price": null,
+     "unit": "can",
+     "step": 1,
+     "img": "assets/products/p46.jpg"
+    },
+    {
+     "label": "Palmolein 1 L pouch",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p47.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ghee",
+   "cat": "oil",
+   "emoji": "🧈",
+   "name": {
+    "en": "Vanaspati Ghee",
+    "hi": "वनस्पति घी (तूप)",
+    "gu": "વનસ્પતિ ઘી"
+   },
+   "options": [
+    {
+     "label": "Ruchi No.1 200 g",
+     "price": 48,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p18.jpg"
+    }
+   ]
+  },
+  {
+   "id": "coconutoil",
+   "cat": "oil",
+   "emoji": "🥥",
+   "name": {
+    "en": "Coconut Oil",
+    "hi": "नारियल तेल (खोबरेल)",
+    "gu": "ખોપરેલ"
+   },
+   "options": [
+    {
+     "label": "Princess 200 ml",
+     "price": 80,
+     "unit": "bottle",
+     "step": 1,
+     "img": "assets/products/p26.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sugar",
+   "cat": "oil",
+   "emoji": "🍬",
+   "name": {
+    "en": "Sugar",
+    "hi": "चीनी (साखर)",
+    "gu": "સાકર"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 60,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "salt",
+   "cat": "oil",
+   "emoji": "🧂",
+   "name": {
+    "en": "Salt",
+    "hi": "नमक (मीठ)",
+    "gu": "મીઠું"
+   },
+   "options": [
+    {
+     "label": "Table Top 1 kg",
+     "price": 20,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p56.jpg"
+    }
+   ]
+  },
+  {
+   "id": "tea",
+   "cat": "tea",
+   "emoji": "🍵",
+   "name": {
+    "en": "Tea (Chai Patti)",
+    "hi": "चाय पत्ती (चहा)",
+    "gu": "ચા"
+   },
+   "options": [
+    {
+     "label": "Wagh Bakri Navchetan",
+     "price": 80,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "teamasala",
+   "cat": "tea",
+   "emoji": "🫖",
+   "name": {
+    "en": "Tea Masala",
+    "hi": "चाय मसाला",
+    "gu": "ચા મસાલો"
+   },
+   "options": [
+    {
+     "label": "50 g",
+     "price": 70,
+     "unit": "packet",
+     "step": 1,
+     "img": ""
+    }
+   ]
+  },
+  {
+   "id": "milkpowder",
+   "cat": "tea",
+   "emoji": "🥛",
+   "name": {
+    "en": "Milk Powder",
+    "hi": "दूध पाउडर",
+    "gu": "દૂધ પાવડર"
+   },
+   "options": [
+    {
+     "label": "Amulspray 500 g",
+     "price": 250,
+     "unit": "jar",
+     "step": 1,
+     "img": "assets/products/p5.jpg"
+    }
+   ]
+  },
+  {
+   "id": "milk",
+   "cat": "tea",
+   "emoji": "🥛",
+   "name": {
+    "en": "Amul Taaza Milk (Carton)",
+    "hi": "अमूल ताज़ा दूध (कार्टन)",
+    "gu": "અમૂલ તાજા દૂધ (કાર્ટન)"
+   },
+   "options": [
+    {
+     "label": "1 carton",
+     "price": null,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p84.jpg"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "cat": "tea",
+   "emoji": "💧",
+   "name": {
+    "en": "Water Bottle Box",
+    "hi": "पानी की बोतल पेटी",
+    "gu": "પાણીની બોટલ પેટી"
+   },
+   "options": [
+    {
+     "label": "Aqua box",
+     "price": 150,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p83.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sabzimasala",
+   "cat": "masala",
+   "emoji": "🌶️",
+   "name": {
+    "en": "Garam / Sabzi Masala",
+    "hi": "गरम / सब्ज़ी मसाला",
+    "gu": "ગરમ / શાક મસાલો"
+   },
+   "options": [
+    {
+     "label": "Healthy (loose price)",
+     "price": 240,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p6.jpg"
+    }
+   ]
+  },
+  {
+   "id": "chillipowder",
+   "cat": "masala",
+   "emoji": "🌶️",
+   "name": {
+    "en": "Red Chilli Powder",
+    "hi": "लाल मिर्च पाउडर (तिखट)",
+    "gu": "મરચાં પાવડર"
+   },
+   "options": [
+    {
+     "label": "Koshish",
+     "price": 280,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p8.jpg"
+    }
+   ]
+  },
+  {
+   "id": "dhaniya",
+   "cat": "masala",
+   "emoji": "🌿",
+   "name": {
+    "en": "Coriander Powder",
+    "hi": "धनिया पाउडर",
+    "gu": "ધાણા પાવડર"
+   },
+   "options": [
+    {
+     "label": "Mother Made",
+     "price": 240,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p9.jpg"
+    }
+   ]
+  },
+  {
+   "id": "haldi",
+   "cat": "masala",
+   "emoji": "🟨",
+   "name": {
+    "en": "Turmeric (Haldi)",
+    "hi": "हल्दी (हळद)",
+    "gu": "હળદર"
+   },
+   "options": [
+    {
+     "label": "Healthy 500 g",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p7.jpg"
+    }
+   ]
+  },
+  {
+   "id": "raijeera",
+   "cat": "masala",
+   "emoji": "⚫",
+   "name": {
+    "en": "Vaghar (Rai-Methi Tadka)",
+    "hi": "वघार (राई-मेथी तड़का)",
+    "gu": "વઘાર (રાઈ-મેથી)"
+   },
+   "options": [
+    {
+     "label": "250 g",
+     "price": 100,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p20.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sambhar",
+   "cat": "masala",
+   "emoji": "🍲",
+   "name": {
+    "en": "Sambhar Masala",
+    "hi": "सांभर मसाला",
+    "gu": "સંભાર મસાલો"
+   },
+   "options": [
+    {
+     "label": "Loose",
+     "price": 280,
+     "unit": "kg",
+     "step": 1,
+     "img": ""
+    }
+   ]
+  },
+  {
+   "id": "everest",
+   "cat": "masala",
+   "emoji": "🌶️",
+   "name": {
+    "en": "Everest Masala Sachets",
+    "hi": "एवरेस्ट मसाला पाउच",
+    "gu": "એવરેસ્ટ મસાલા પાઉચ"
+   },
+   "options": [
+    {
+     "label": "Chicken Masala",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p80.jpg"
+    },
+    {
+     "label": "Meat Masala",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p79.jpg"
+    },
+    {
+     "label": "Green pack",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p81.jpg"
+    }
+   ]
+  },
+  {
+   "id": "khadamasala",
+   "cat": "masala",
+   "emoji": "🍂",
+   "name": {
+    "en": "Whole Garam Masala Sachets",
+    "hi": "खड़ा मसाला पाउच",
+    "gu": "આખા ગરમ મસાલાના પાઉચ"
+   },
+   "options": [
+    {
+     "label": "1 strip",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p49.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sunth",
+   "cat": "masala",
+   "emoji": "🫚",
+   "name": {
+    "en": "Dry Ginger (Sunth)",
+    "hi": "सोंठ",
+    "gu": "સૂંઠ"
+   },
+   "options": [
+    {
+     "label": "1 packet",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p103.jpg"
+    }
+   ]
+  },
+  {
+   "id": "jhinga",
+   "cat": "masala",
+   "emoji": "🦐",
+   "name": {
+    "en": "Jhinga Powder (Dried Prawn Powder)",
+    "hi": "झींगा पाउडर",
+    "gu": "ઝીંગા પાઉડર"
+   },
+   "options": [
+    {
+     "label": "25 kg bag",
+     "price": 1800,
+     "unit": "bag",
+     "step": 1,
+     "img": "assets/products/p102.jpg"
+    }
+   ]
+  },
+  {
+   "id": "imli",
+   "cat": "masala",
+   "emoji": "🟤",
+   "name": {
+    "en": "Tamarind (Imli)",
+    "hi": "इमली (अमली)",
+    "gu": "આમલી"
+   },
+   "options": [
+    {
+     "label": "1 packet",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": ""
+    }
+   ]
+  },
+  {
+   "id": "kokum",
+   "cat": "masala",
+   "emoji": "🟣",
+   "name": {
+    "en": "Kokum",
+    "hi": "कोकम",
+    "gu": "કોકમ"
+   },
+   "options": [
+    {
+     "label": "1 packet",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": ""
+    }
+   ]
+  },
+  {
+   "id": "detergent",
+   "cat": "home",
+   "emoji": "🫧",
+   "name": {
+    "en": "Detergent (Surf / Nirma)",
+    "hi": "सर्फ / निरमा",
+    "gu": "સર્ફ / નિરમા"
+   },
+   "options": [
+    {
+     "label": "Surf Excel packet",
+     "price": 40,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p29.jpg"
+    },
+    {
+     "label": "Surf Excel ₹10",
+     "price": 10,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p25.jpg"
+    },
+    {
+     "label": "Samna powder 1 kg",
+     "price": 80,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p87.jpg"
+    },
+    {
+     "label": "Loose powder",
+     "price": null,
+     "unit": "kg",
+     "step": 1,
+     "img": "assets/products/p43.jpg"
+    },
+    {
+     "label": "Wheel bar",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p30.jpg"
+    }
+   ]
+  },
+  {
+   "id": "dishwash",
+   "cat": "home",
+   "emoji": "🍽️",
+   "name": {
+    "en": "Utensil Cleaner (Vim)",
+    "hi": "बर्तन साफ़ करने का (विम)",
+    "gu": "વાસણ સાફ કરવાનું (વીમ)"
+   },
+   "options": [
+    {
+     "label": "Shine7 powder 1 kg",
+     "price": 40,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p35.jpg"
+    },
+    {
+     "label": "Vim bar",
+     "price": 10,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p32.jpg"
+    }
+   ]
+  },
+  {
+   "id": "soap",
+   "cat": "home",
+   "emoji": "🧼",
+   "name": {
+    "en": "Bath Soap",
+    "hi": "नहाने का साबुन (साबण)",
+    "gu": "નહાવાનો સાબુ"
+   },
+   "options": [
+    {
+     "label": "Big soap (Krish)",
+     "price": 40,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p48.jpg"
+    },
+    {
+     "label": "Lux ₹10",
+     "price": 10,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p28.jpg"
+    }
+   ]
+  },
+  {
+   "id": "toothpaste",
+   "cat": "home",
+   "emoji": "🪥",
+   "name": {
+    "en": "Toothpaste",
+    "hi": "टूथपेस्ट",
+    "gu": "ટૂથપેસ્ટ"
+   },
+   "options": [
+    {
+     "label": "Colgate Cibaca",
+     "price": 70,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p41.jpg"
+    }
+   ]
+  },
+  {
+   "id": "toothbrush",
+   "cat": "home",
+   "emoji": "🪥",
+   "name": {
+    "en": "Toothbrush",
+    "hi": "टूथब्रश",
+    "gu": "ટૂથબ્રશ"
+   },
+   "options": [
+    {
+     "label": "Pigeon",
+     "price": 20,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p45.jpg"
+    }
+   ]
+  },
+  {
+   "id": "blade",
+   "cat": "home",
+   "emoji": "🪒",
+   "name": {
+    "en": "Shaving Blade",
+    "hi": "ब्लेड",
+    "gu": "બ્લેડ"
+   },
+   "options": [
+    {
+     "label": "Wilkinson Sword (10+1)",
+     "price": 30,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p109.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gabha",
+   "cat": "home",
+   "emoji": "🧶",
+   "name": {
+    "en": "Gabha (Cotton Waste for Cleaning)",
+    "hi": "गाभा (सफ़ाई का सूती कपड़ा)",
+    "gu": "ગાભા"
+   },
+   "options": [
+    {
+     "label": "1 bag",
+     "price": 30,
+     "unit": "bag",
+     "step": 1,
+     "img": "assets/products/p97.jpg"
+    }
+   ]
+  },
+  {
+   "id": "matchbox",
+   "cat": "home",
+   "emoji": "🔥",
+   "name": {
+    "en": "Matchbox",
+    "hi": "माचिस",
+    "gu": "માચીસ"
+   },
+   "options": [
+    {
+     "label": "Dhwaja (10 boxes)",
+     "price": 20,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p31.jpg"
+    }
+   ]
+  },
+  {
+   "id": "lighter",
+   "cat": "home",
+   "emoji": "🔥",
+   "name": {
+    "en": "Lighter",
+    "hi": "लाइटर",
+    "gu": "લાઇટર"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": 15,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p64.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cell",
+   "cat": "home",
+   "emoji": "🔋",
+   "name": {
+    "en": "Battery Cell",
+    "hi": "सेल (बैटरी)",
+    "gu": "સેલ"
+   },
+   "options": [
+    {
+     "label": "Nippo cell",
+     "price": 15,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p105.jpg"
+    },
+    {
+     "label": "Nippo pack",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p104.jpg"
+    }
+   ]
+  },
+  {
+   "id": "torch",
+   "cat": "home",
+   "emoji": "🔦",
+   "name": {
+    "en": "Torch",
+    "hi": "टॉर्च",
+    "gu": "ટોર્ચ"
+   },
+   "options": [
+    {
+     "label": "Nippo Rocky LED",
+     "price": 150,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p34.jpg"
+    }
+   ]
+  },
+  {
+   "id": "chakla",
+   "cat": "kitchen",
+   "emoji": "🫓",
+   "name": {
+    "en": "Chakla Belan (Rolling Board & Pin)",
+    "hi": "चकला बेलन (पोळपाट लाटणे)",
+    "gu": "પાટલી વેલણ"
+   },
+   "options": [
+    {
+     "label": "1 set",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p75.jpg"
+    }
+   ]
+  },
+  {
+   "id": "utensil",
+   "cat": "kitchen",
+   "emoji": "🥄",
+   "name": {
+    "en": "Spoons & Ladles",
+    "hi": "चम्मच और कड़छी",
+    "gu": "ચમચા અને કડછી"
+   },
+   "options": [
+    {
+     "label": "Spatula, tongs & spoon",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p76.jpg"
+    },
+    {
+     "label": "Ladle (Kadchi)",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p77.jpg"
+    },
+    {
+     "label": "Serving spoon",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p78.jpg"
+    }
+   ]
+  },
+  {
+   "id": "knife",
+   "cat": "kitchen",
+   "emoji": "🔪",
+   "name": {
+    "en": "Knife",
+    "hi": "चाकू (सुरी)",
+    "gu": "ચપ્પુ"
+   },
+   "options": [
+    {
+     "label": "Big knife",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p52.jpg"
+    },
+    {
+     "label": "Bread knife & small knife",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p53.jpg"
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "cat": "kitchen",
+   "emoji": "🪣",
+   "name": {
+    "en": "Plastic Can (Jerry Can)",
+    "hi": "प्लास्टिक कैन",
+    "gu": "પ્લાસ્ટિક કેન"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p74.jpg"
+    }
+   ]
+  },
+  {
+   "id": "burner",
+   "cat": "stove",
+   "emoji": "🔥",
+   "name": {
+    "en": "Stove Burner",
+    "hi": "स्टोव बर्नर",
+    "gu": "સ્ટવ બર્નર"
+   },
+   "options": [
+    {
+     "label": "Samrat No.3",
+     "price": 450,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p61.jpg"
+    },
+    {
+     "label": "Burner with pipe & ring",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p59.jpg"
+    }
+   ]
+  },
+  {
+   "id": "nipple",
+   "cat": "stove",
+   "emoji": "🔩",
+   "name": {
+    "en": "Stove Nipple",
+    "hi": "स्टोव निप्पल",
+    "gu": "સ્ટવ નીપલ"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": 15,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p92.jpg"
+    }
+   ]
+  },
+  {
+   "id": "stovepin",
+   "cat": "stove",
+   "emoji": "📍",
+   "name": {
+    "en": "Stove Pin",
+    "hi": "स्टोव पिन",
+    "gu": "સ્ટવ પીન"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": 20,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p91.jpg"
+    }
+   ]
+  },
+  {
+   "id": "washer",
+   "cat": "stove",
+   "emoji": "⭕",
+   "name": {
+    "en": "Stove Washer",
+    "hi": "स्टोव वॉशर",
+    "gu": "સ્ટવ વાયસર"
+   },
+   "options": [
+    {
+     "label": "Rubber washer",
+     "price": 15,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p93.jpg"
+    },
+    {
+     "label": "Leather washer",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p95.jpg"
+    },
+    {
+     "label": "Rubber cap",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p100.jpg"
+    },
+    {
+     "label": "Metal disc",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p99.jpg"
+    }
+   ]
+  },
+  {
+   "id": "valve",
+   "cat": "stove",
+   "emoji": "🔧",
+   "name": {
+    "en": "Stove Valve",
+    "hi": "स्टोव वाल्व",
+    "gu": "સ્ટવ વાલ્વ"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": 15,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p94.jpg"
+    }
+   ]
+  },
+  {
+   "id": "wick",
+   "cat": "stove",
+   "emoji": "🕯️",
+   "name": {
+    "en": "Stove Wick (Vati)",
+    "hi": "स्टोव बत्ती (वाती)",
+    "gu": "સ્ટવ વાટ"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": 20,
+     "unit": "piece",
+     "step": 1,
+     "img": ""
+    }
+   ]
+  },
+  {
+   "id": "pumprod",
+   "cat": "stove",
+   "emoji": "🪛",
+   "name": {
+    "en": "Stove Pump Rod",
+    "hi": "स्टोव पंप रॉड",
+    "gu": "સ્ટવ પંપ સળિયો"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p98.jpg"
+    }
+   ]
+  },
+  {
+   "id": "stovepipe",
+   "cat": "stove",
+   "emoji": "🔧",
+   "name": {
+    "en": "Stove Pipe",
+    "hi": "स्टोव पाइप",
+    "gu": "સ્ટવ પાઇપ"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p96.jpg"
+    }
+   ]
+  },
+  {
+   "id": "stovekey",
+   "cat": "stove",
+   "emoji": "🔧",
+   "name": {
+    "en": "Stove Key / Spanner",
+    "hi": "स्टोव चाबी / पाना",
+    "gu": "સ્ટવ ચાવી / પાનું"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p101.jpg"
+    }
+   ]
+  },
+  {
+   "id": "wrench",
+   "cat": "tools",
+   "emoji": "🔧",
+   "name": {
+    "en": "Pipe Wrench",
+    "hi": "पाइप पाना",
+    "gu": "પાઇપ પાનું"
+   },
+   "options": [
+    {
+     "label": "1 piece",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p55.jpg"
+    }
+   ]
+  },
+  {
+   "id": "araldite",
+   "cat": "tools",
+   "emoji": "🧪",
+   "name": {
+    "en": "Araldite (Epoxy Glue)",
+    "hi": "अराल्डाइट (गोंद)",
+    "gu": "અરાલ્ડાઇટ (ગુંદર)"
+   },
+   "options": [
+    {
+     "label": "Small 36 g",
+     "price": null,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p36.jpg"
+    },
+    {
+     "label": "Big",
+     "price": null,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p37.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mseal",
+   "cat": "tools",
+   "emoji": "🧱",
+   "name": {
+    "en": "M-Seal (Leak Sealant)",
+    "hi": "एम-सील",
+    "gu": "એમ-સીલ"
+   },
+   "options": [
+    {
+     "label": "Big",
+     "price": null,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p38.jpg"
+    },
+    {
+     "label": "Small",
+     "price": null,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p39.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gland",
+   "cat": "tools",
+   "emoji": "🧵",
+   "name": {
+    "en": "Gland Packing Rope",
+    "hi": "ग्लैंड पैकिंग रस्सी",
+    "gu": "ગ્લેન્ડ પેકિંગ દોરી"
+   },
+   "options": [
+    {
+     "label": "Hema",
+     "price": null,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p62.jpg"
+    }
+   ]
+  },
+  {
+   "id": "fingercot",
+   "cat": "tools",
+   "emoji": "🧤",
+   "name": {
+    "en": "Finger Cots (Rubber)",
+    "hi": "उंगली रबर कवर",
+    "gu": "આંગળીના રબર કવર"
+   },
+   "options": [
+    {
+     "label": "Anchor 144 pcs",
+     "price": null,
+     "unit": "box",
+     "step": 1,
+     "img": "assets/products/p33.jpg"
+    }
+   ]
+  },
+  {
+   "id": "navlamp",
+   "cat": "tools",
+   "emoji": "🚨",
+   "name": {
+    "en": "Boat Signal Light",
+    "hi": "बोट सिग्नल लाइट",
+    "gu": "બોટ સિગ્નલ લાઇટ"
+   },
+   "options": [
+    {
+     "label": "Red",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p57.jpg"
+    },
+    {
+     "label": "Green",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p58.jpg"
+    }
+   ]
+  },
+  {
+   "id": "holder",
+   "cat": "tools",
+   "emoji": "💡",
+   "name": {
+    "en": "Bulb Holder",
+    "hi": "बल्ब होल्डर",
+    "gu": "બલ્બ હોલ્ડર"
+   },
+   "options": [
+    {
+     "label": "Batten holder",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p65.jpg"
+    },
+    {
+     "label": "Angle holder",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p63.jpg"
+    },
+    {
+     "label": "Black holder",
+     "price": null,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p66.jpg"
+    }
+   ]
+  },
+  {
+   "id": "agarbatti",
+   "cat": "puja",
+   "emoji": "🪔",
+   "name": {
+    "en": "Agarbatti (Incense Sticks)",
+    "hi": "अगरबत्ती",
+    "gu": "અગરબત્તી"
+   },
+   "options": [
+    {
+     "label": "Royal Kasturi 100 g",
+     "price": 70,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p40.jpg"
+    }
+   ]
+  },
+  {
+   "id": "jyot",
+   "cat": "puja",
+   "emoji": "🪔",
+   "name": {
+    "en": "Jyot (Diya Wicks)",
+    "hi": "ज्योत बत्ती",
+    "gu": "જ્યોત"
+   },
+   "options": [
+    {
+     "label": "1 packet",
+     "price": 15,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p88.jpg"
+    }
+   ]
+  },
+  {
+   "id": "kumkum",
+   "cat": "puja",
+   "emoji": "🔴",
+   "name": {
+    "en": "Kumkum",
+    "hi": "कुमकुम (कुंकू)",
+    "gu": "કંકુ"
+   },
+   "options": [
+    {
+     "label": "1 packet",
+     "price": 30,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p90.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cotton",
+   "cat": "puja",
+   "emoji": "☁️",
+   "name": {
+    "en": "Cotton (Kapus)",
+    "hi": "रुई (कापूस)",
+    "gu": "કપાસ (રૂ)"
+   },
+   "options": [
+    {
+     "label": "1 packet",
+     "price": 15,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p89.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pujaghee",
+   "cat": "puja",
+   "emoji": "🧈",
+   "name": {
+    "en": "Puja Ghee",
+    "hi": "पूजा का घी",
+    "gu": "પૂજા ઘી"
+   },
+   "options": [
+    {
+     "label": "Gini Divya Shakti",
+     "price": 240,
+     "unit": "jar",
+     "step": 1,
+     "img": "assets/products/p17.jpg"
+    }
+   ]
+  },
+  {
+   "id": "beedi",
+   "cat": "tobacco",
+   "emoji": "🚬",
+   "name": {
+    "en": "Beedi",
+    "hi": "बीड़ी",
+    "gu": "બીડી"
+   },
+   "options": [
+    {
+     "label": "Bengal King 205",
+     "price": 520,
+     "unit": "bundle",
+     "step": 1,
+     "img": "assets/products/p70.jpg"
+    },
+    {
+     "label": "Shivaji",
+     "price": 500,
+     "unit": "bundle",
+     "step": 1,
+     "img": ""
+    },
+    {
+     "label": "Tanmay",
+     "price": null,
+     "unit": "bundle",
+     "step": 1,
+     "img": "assets/products/p71.jpg"
+    },
+    {
+     "label": "Sabale",
+     "price": null,
+     "unit": "bundle",
+     "step": 1,
+     "img": "assets/products/p72.jpg"
+    }
+   ]
+  },
+  {
+   "id": "tobacco",
+   "cat": "tobacco",
+   "emoji": "🍂",
+   "name": {
+    "en": "Tobacco",
+    "hi": "तंबाकू",
+    "gu": "તંબાકુ"
+   },
+   "options": [
+    {
+     "label": "J.P",
+     "price": 200,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p67.jpg"
+    },
+    {
+     "label": "Mahendra",
+     "price": 260,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p68.jpg"
+    },
+    {
+     "label": "Kamath",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p73.jpg"
+    },
+    {
+     "label": "Chandrapuri Sant Deep",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p69.jpg"
+    },
+    {
+     "label": "H.N. Brothers",
+     "price": null,
+     "unit": "packet",
+     "step": 1,
+     "img": "assets/products/p82.jpg"
+    }
+   ]
+  },
+  {
+   "id": "chuna",
+   "cat": "tobacco",
+   "emoji": "⚪",
+   "name": {
+    "en": "Chuna (Lime Paste)",
+    "hi": "चूना",
+    "gu": "ચૂનો"
+   },
+   "options": [
+    {
+     "label": "Raja Chuna pouch",
+     "price": 20,
+     "unit": "piece",
+     "step": 1,
+     "img": "assets/products/p42.jpg"
+    },
+    {
+     "label": "Raja Chuna tub",
+     "price": null,
+     "unit": "jar",
+     "step": 1,
+     "img": "assets/products/p27.jpg"
+    }
+   ]
+  }
+ ]
+}

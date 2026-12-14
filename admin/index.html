@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Admin — Hemani Tradelinks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin/admin.css?v=1" />
+</head>
+<body>
+  <!-- ============ LOGIN ============ -->
+  <main class="login" id="loginView" hidden>
+    <form class="login-card" id="loginForm">
+      <div class="brand">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 8h6l5 22h22l5-15H13" fill="none" stroke="#2f8f46" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="38" r="3.6" fill="#f2792b"/><circle cx="34" cy="38" r="3.6" fill="#f2792b"/></svg>
+        <div><strong><span class="g">Hemani</span> <span class="o">Tradelinks</span></strong><small>Admin</small></div>
+      </div>
+      <h1>Sign in</h1>
+      <label>Username<input id="user" autocomplete="username" required /></label>
+      <label>Password<input id="pass" type="password" autocomplete="current-password" required /></label>
+      <p class="err" id="loginErr" hidden></p>
+      <button class="btn primary" type="submit">Sign in</button>
+    </form>
+  </main>
+
+  <!-- ============ ADMIN ============ -->
+  <div class="app" id="appView" hidden>
+    <header class="top">
+      <div class="brand">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 8h6l5 22h22l5-15H13" fill="none" stroke="#2f8f46" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="38" r="3.6" fill="#f2792b"/><circle cx="34" cy="38" r="3.6" fill="#f2792b"/></svg>
+        <div><strong><span class="g">Hemani</span> <span class="o">Tradelinks</span></strong><small>Admin</small></div>
+      </div>
+      <nav class="tabs" role="tablist">
+        <button class="tab on" data-tab="products" role="tab">Products &amp; Prices</button>
+        <button class="tab" data-tab="sections" role="tab">Sections</button>
+      </nav>
+      <div class="top-actions">
+        <a class="btn ghost" href="/" target="_blank" rel="noopener">View shop ↗</a>
+        <button class="btn ghost" id="logoutBtn">Log out</button>
+      </div>
+    </header>
+
+    <!-- Products tab -->
+    <section id="tab-products" class="panel">
+      <div class="toolbar">
+        <input type="search" id="q" placeholder="Search products…" aria-label="Search products" />
+        <select id="secFilter" aria-label="Filter by section"></select>
+        <label class="chk"><input type="checkbox" id="noPrice" /> Only items without a price</label>
+        <button class="btn primary" id="addProduct">+ Add product</button>
+      </div>
+      <p class="hint">Change prices, names or photos, then press <b>Save changes</b> at the bottom. Leave a price empty to show “Price on WhatsApp”.</p>
+      <div id="list"></div>
+    </section>
+
+    <!-- Sections tab -->
+    <section id="tab-sections" class="panel" hidden>
+      <div class="toolbar">
+        <p class="hint">Rename a section or change its cover photo. Products are moved between sections on the Products tab.</p>
+        <button class="btn primary" id="addSection">+ Add section</button>
+      </div>
+      <div id="secList" class="sec-list"></div>
+    </section>
+
+    <!-- Save bar -->
+    <div class="savebar" id="savebar">
+      <span id="dirtyMsg">No unsaved changes</span>
+      <button class="btn ghost" id="discardBtn" disabled>Undo all</button>
+      <button class="btn primary" id="saveBtn" disabled>Save changes</button>
+    </div>
+  </div>
+
+  <input type="file" id="filePick" accept="image/jpeg,image/png,image/webp" hidden />
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/products.js?v=8"></script>
+  <script src="/admin/admin.js?v=1"></script>
+</body>
+</html>

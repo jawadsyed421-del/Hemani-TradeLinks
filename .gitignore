@@ -1,0 +1,5 @@
+# private login details
+.env
+# automatic catalog backups
+data/backups/
+node_modules/

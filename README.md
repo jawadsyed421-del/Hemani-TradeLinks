@@ -17,3 +17,15 @@ prices are confirmed on WhatsApp.
 python -m http.server 5500
 ```
 Then open http://localhost:5500
+
+## Admin (edit prices, upload photos)
+
+The site now runs on a small Node server so the admin can save changes.
+
+1. Install Node.js (https://nodejs.org) if it isn't installed.
+2. Copy `.env.example` to `.env` and put the admin username and password in it.
+   `.env` is private and is never pushed to GitHub.
+3. Start the site: `node server.js`
+4. Shop: http://localhost:5500 — Admin: http://localhost:5500/admin
+
+The admin page is not linked anywhere on the shop. Every save keeps a backup in `data/backups/`.
