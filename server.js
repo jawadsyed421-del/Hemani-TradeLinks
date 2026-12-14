@@ -48,7 +48,7 @@ http.createServer((req, res) => {
   if (p === "/admin" || p === "/admin/") {
     return serveFile(res, "/admin/index.html", { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store", "X-Frame-Options": "DENY" });
   }
-  if (p === "/") p = "/index.html";
+  if (p === "/" || p === "/shop" || p === "/shop/" || /^\/shop\/[^/]+\/?$/.test(p)) p = "/index.html";
   if (PUBLIC_FILES.has(p)) return serveFile(res, p);
   if (/^\/assets\/[A-Za-z0-9_\-/.]+$/.test(p) && !p.includes("..") && TYPES[path.extname(p).toLowerCase()]) return serveFile(res, p);
   return notFound(res);

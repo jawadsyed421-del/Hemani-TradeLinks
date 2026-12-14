@@ -11,7 +11,7 @@
     PRODUCTS = data.products || [];
     SECTIONS = data.sections || [];
   } catch (e) {
-    $("grid").innerHTML = '<p class="empty">Could not load the product list. Please refresh the page.</p>';
+    document.body.insertAdjacentHTML("afterbegin", '<p class="empty load-err">Could not load the product list. Please refresh the page.</p>');
   }
   const byId = Object.fromEntries(PRODUCTS.map((p) => [p.id, p]));
   const secById = Object.fromEntries(SECTIONS.map((s) => [s.id, s]));
@@ -30,6 +30,10 @@
       "shop.search": "Search onion, dal, tel…", "shop.empty": "No items match your search.",
       "shop.sections": "Shop by section", "shop.hint": "Tap a section to open it. Tap more than one to see them together.",
       "shop.showing": "Showing", "shop.clear": "Show all", "shop.items": "items",
+      "home.title": "Shop by section", "home.sub": "Pick a section to see its products, sizes and prices.",
+      "nav.all": "All sections", "shop.allTitle": "All sections", "shop.allSub": "Choose a section, or search for any item.",
+      "shop.results": "Search results for", "shop.secSub": "Pick a size, add to your basket and send it on WhatsApp.",
+      "shop.notFound": "This section doesn't exist.", "shop.back": "See all sections", "shop.other": "Other sections",
       "foot.tag": "Chalti Firti Dukan — your kirana store on wheels.", "foot.orders": "Orders & enquiries:",
       "cart.title": "Your Basket", "cart.empty": "Your basket is empty.", "cart.start": "Start shopping →", "cart.total": "Total items",
       "cart.est": "Estimated total", "cart.estNote": "+ {n} item(s) priced on WhatsApp",
@@ -54,6 +58,10 @@
       "shop.search": "प्याज़, दाल, तेल खोजें…", "shop.empty": "कोई सामान नहीं मिला।",
       "shop.sections": "विभाग के अनुसार ख़रीदें", "shop.hint": "किसी विभाग पर टैप करें। एक से ज़्यादा चुन सकते हैं।",
       "shop.showing": "दिखा रहे हैं", "shop.clear": "सब दिखाएँ", "shop.items": "सामान",
+      "home.title": "विभाग चुनें", "home.sub": "किसी विभाग को खोलकर उसका सामान, साइज़ और दाम देखें।",
+      "nav.all": "सभी विभाग", "shop.allTitle": "सभी विभाग", "shop.allSub": "कोई विभाग चुनें या कोई भी सामान खोजें।",
+      "shop.results": "खोज के नतीजे:", "shop.secSub": "साइज़ चुनें, टोकरी में डालें और WhatsApp पर भेजें।",
+      "shop.notFound": "यह विभाग नहीं मिला।", "shop.back": "सभी विभाग देखें", "shop.other": "दूसरे विभाग",
       "foot.tag": "चलती फिरती दुकान — पहियों पर आपकी किराना दुकान।", "foot.orders": "ऑर्डर और पूछताछ:",
       "cart.title": "आपकी टोकरी", "cart.empty": "आपकी टोकरी खाली है।", "cart.start": "सामान चुनें →", "cart.total": "कुल सामान",
       "cart.est": "अंदाज़न कुल", "cart.estNote": "+ {n} सामान का दाम WhatsApp पर",
@@ -78,6 +86,10 @@
       "shop.search": "કાંદા, દાળ, તેલ શોધો…", "shop.empty": "કોઈ સામાન મળ્યો નહીં.",
       "shop.sections": "વિભાગ પ્રમાણે ખરીદો", "shop.hint": "વિભાગ પર ટેપ કરો. એકથી વધુ પસંદ કરી શકો છો.",
       "shop.showing": "બતાવીએ છીએ", "shop.clear": "બધું બતાવો", "shop.items": "વસ્તુ",
+      "home.title": "વિભાગ પસંદ કરો", "home.sub": "વિભાગ ખોલીને તેનો સામાન, સાઇઝ અને ભાવ જુઓ.",
+      "nav.all": "બધા વિભાગ", "shop.allTitle": "બધા વિભાગ", "shop.allSub": "કોઈ વિભાગ પસંદ કરો અથવા કોઈ પણ વસ્તુ શોધો.",
+      "shop.results": "શોધનાં પરિણામ:", "shop.secSub": "સાઇઝ પસંદ કરો, ટોપલીમાં ઉમેરો અને WhatsApp પર મોકલો.",
+      "shop.notFound": "આ વિભાગ મળ્યો નહીં.", "shop.back": "બધા વિભાગ જુઓ", "shop.other": "બીજા વિભાગ",
       "foot.tag": "ચાલતી ફરતી દુકાન — પૈડાં પર તમારી કરિયાણાની દુકાન.", "foot.orders": "ઓર્ડર અને પૂછપરછ:",
       "cart.title": "તમારી ટોપલી", "cart.empty": "તમારી ટોપલી ખાલી છે.", "cart.start": "સામાન પસંદ કરો →", "cart.total": "કુલ સામાન",
       "cart.est": "અંદાજિત કુલ", "cart.estNote": "+ {n} વસ્તુનો ભાવ WhatsApp પર",
@@ -108,6 +120,7 @@
   const otherNames = (p) => ["en", "hi", "gu"].filter((l) => l !== lang).map((l) => p.name[l]).filter(Boolean).join(" · ");
   const keyOf = (id, oi) => `${id}:${oi}`;
   const parseKey = (k) => { const [id, oi] = k.split(":"); return { p: byId[id], o: byId[id] && byId[id].options[+oi], oi: +oi }; };
+  const src = (v) => (!v || /^https?:\/\//.test(v) || v.startsWith("/") ? v : "/" + v);
   const productImg = (p, oi) => (p.options[oi] && p.options[oi].img) || (p.options.find((o) => o.img) || {}).img || "";
   const priceText = (o) => (o.price == null ? `<span class="ask">${esc(t("ask"))}</span>` : `<b>${rs(o.price)}</b> <span>/ ${esc(unitName(o.unit))}</span>`);
 
@@ -117,8 +130,14 @@
   for (const k of Object.keys(cart)) if (!parseKey(k).o) delete cart[k];
   const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(cart)); } catch (e) {} };
   const chosen = {}; // product id -> chosen option index
-  let openSecs = new Set(); // empty = all sections
-  let query = "";
+
+  /* ---------- which page is this? /  ·  /shop  ·  /shop/<section> ---------- */
+  const route = location.pathname.replace(/\/+$/, "").match(/^\/shop(?:\/([^/]+))?$/);
+  const IS_SHOP = !!route;
+  const CAT = route && route[1] ? decodeURIComponent(route[1]) : null;
+  let query = new URLSearchParams(location.search).get("q") || "";
+  const countIn = (id) => PRODUCTS.filter((p) => p.cat === id).length;
+  const secLink = (id) => `/shop/${encodeURIComponent(id)}`;
 
   function setQty(k, qty) {
     qty = Math.round(qty * 100) / 100;
@@ -139,25 +158,70 @@
       b.classList.toggle("on", b.dataset.lang === lang);
       b.setAttribute("aria-pressed", b.dataset.lang === lang);
     });
-    renderSections(); renderGrid(); renderCart();
+    renderDropdown(); renderHome(); renderShop(); renderCart();
   }
 
-  /* ---------- section tiles (tap to open; tap several to combine) ---------- */
-  function renderSections() {
-    const count = (id) => PRODUCTS.filter((p) => p.cat === id).length;
-    $("sections").innerHTML = SECTIONS.map((s) => `
-      <button class="sec${openSecs.has(s.id) ? " on" : ""}" data-sec="${s.id}" aria-pressed="${openSecs.has(s.id)}">
-        <span class="sec-img"><img src="${esc(s.img)}" alt="" loading="lazy" /></span>
-        <span class="sec-name">${esc(nm(s))}</span>
-        <span class="sec-count">${count(s.id)} ${esc(t("shop.items"))}</span>
-        <span class="tick" aria-hidden="true">✓</span>
-      </button>`).join("");
-    const bar = $("secBar");
-    bar.hidden = openSecs.size === 0;
-    bar.innerHTML = openSecs.size
-      ? `<span>${esc(t("shop.showing"))}:</span> ${[...openSecs].map((id) => `<button class="pill-x" data-sec="${id}">${esc(nm(secById[id]))} ✕</button>`).join("")}
-         <button class="clear" data-clear>${esc(t("shop.clear"))}</button>`
+  /* ---------- Shop dropdown in the menu ---------- */
+  function renderDropdown() {
+    $("shopMenu").innerHTML = `
+      <a href="/shop" class="dd-all${IS_SHOP && !CAT ? " on" : ""}">${esc(t("nav.all"))} <span>→</span></a>
+      ${SECTIONS.map((s) => `
+        <a href="${secLink(s.id)}" class="dd-item${s.id === CAT ? " on" : ""}">
+          <img src="${esc(src(s.img))}" alt="" loading="lazy" />
+          <span class="dd-name">${esc(nm(s))}</span>
+          <span class="dd-count">${countIn(s.id)}</span>
+        </a>`).join("")}`;
+    document.querySelector(".nav-home").classList.toggle("active", !IS_SHOP);
+    $("shopBtn").classList.toggle("active", IS_SHOP);
+  }
+  function setDropdown(open) {
+    $("shopMenu").hidden = !open;
+    $("shopBtn").setAttribute("aria-expanded", String(open));
+    $("shopDD").classList.toggle("open", open);
+  }
+
+  /* ---------- section tiles (links to each section's page) ---------- */
+  const tiles = () => SECTIONS.map((s) => `
+    <a class="cat" href="${secLink(s.id)}">
+      <span class="cat-img"><img src="${esc(src(s.img))}" alt="" loading="lazy" /></span>
+      <span class="cat-name">${esc(nm(s))}</span>
+      <span class="cat-count">${countIn(s.id)} ${esc(t("shop.items"))} →</span>
+    </a>`).join("");
+
+  function renderHome() {
+    if (IS_SHOP) return;
+    $("catGrid").innerHTML = tiles();
+  }
+
+  /* ---------- shop pages ---------- */
+  function renderShop() {
+    if (!IS_SHOP) return;
+    const sec = CAT && secById[CAT];
+    const crumbs = [`<a href="/">${esc(t("nav.home"))}</a>`, CAT ? `<a href="/shop">${esc(t("nav.shop"))}</a>` : `<span>${esc(t("nav.shop"))}</span>`];
+    if (sec) crumbs.push(`<span>${esc(nm(sec))}</span>`);
+    $("crumbs").innerHTML = crumbs.join('<i aria-hidden="true">/</i>');
+
+    if (CAT && !sec) {
+      $("catHead").innerHTML = `<h2>${esc(t("shop.notFound"))}</h2>`;
+      $("search").hidden = true; $("catChips").innerHTML = "";
+      $("grid").innerHTML = `<div class="cat-grid">${tiles()}</div>`;
+      $("emptyMsg").hidden = true;
+      document.title = "Hemani Tradelinks — Shop";
+      return;
+    }
+    $("catHead").innerHTML = sec
+      ? `<img class="cat-hero" src="${esc(src(sec.img))}" alt="" />
+         <div><h2>${esc(nm(sec))}</h2><p class="sub">${countIn(sec.id)} ${esc(t("shop.items"))} · ${esc(t("shop.secSub"))}</p></div>`
+      : `<div><span class="pill">${esc(t("shop.pill"))}</span><h2>${esc(t("shop.allTitle"))}</h2><p class="sub">${esc(t("shop.allSub"))}</p></div>`;
+    document.title = `${sec ? nm(sec) + " — " : "Shop — "}Hemani Tradelinks`;
+
+    // quick switch between sections
+    $("catChips").innerHTML = sec
+      ? `<span class="chips-label">${esc(t("shop.other"))}:</span>` + SECTIONS.map((s) =>
+          `<a href="${secLink(s.id)}" class="chip${s.id === CAT ? " on" : ""}"${s.id === CAT ? ' aria-current="page"' : ""}>${esc(nm(s))}</a>`).join("")
       : "";
+    if ($("search").value !== query) $("search").value = query;
+    renderGrid();
   }
 
   /* ---------- product grid, grouped section-wise ---------- */
@@ -167,7 +231,7 @@
     const k = keyOf(p.id, oi);
     const qty = cart[k] || 0;
     const img = productImg(p, oi);
-    const pic = img ? `<img src="${esc(img)}" alt="${esc(nm(p))}" loading="lazy" />` : `<span class="emoji" aria-hidden="true">${p.emoji || "🛒"}</span>`;
+    const pic = img ? `<img src="${esc(src(img))}" alt="${esc(nm(p))}" loading="lazy" />` : `<span class="emoji" aria-hidden="true">${p.emoji || "🛒"}</span>`;
     const inBasket = p.options.reduce((n, _, i) => n + (cart[keyOf(p.id, i)] ? 1 : 0), 0);
     const opts = p.options.length > 1
       ? `<div class="opts" role="radiogroup" aria-label="${esc(t("size"))}">${p.options.map((x, i) =>
@@ -188,21 +252,32 @@
   }
 
   function renderGrid() {
+    if (!IS_SHOP || (CAT && !secById[CAT])) return;
     const q = query.trim().toLowerCase();
     const match = (p) => !q || Object.values(p.name).some((n) => n.toLowerCase().includes(q)) || p.options.some((o) => o.label.toLowerCase().includes(q));
-    const secs = SECTIONS.filter((s) => openSecs.size === 0 || openSecs.has(s.id));
+    const empty = $("emptyMsg");
+    if (CAT) {
+      const list = PRODUCTS.filter((p) => p.cat === CAT && match(p));
+      $("grid").innerHTML = `<div class="grid">${list.map(card).join("")}</div>`;
+      empty.textContent = t("shop.empty"); empty.hidden = list.length > 0;
+      return;
+    }
+    if (!q) { // /shop with no search: show every section as a tile
+      $("grid").innerHTML = `<div class="cat-grid">${tiles()}</div>`;
+      empty.hidden = true;
+      return;
+    }
     let total = 0;
-    const html = secs.map((s) => {
+    $("grid").innerHTML = `<h3 class="results-title">${esc(t("shop.results"))} “${esc(query.trim())}”</h3>` + SECTIONS.map((s) => {
       const list = PRODUCTS.filter((p) => p.cat === s.id && match(p));
       total += list.length;
       if (!list.length) return "";
-      return `<section class="group" id="sec-${s.id}">
-        <h3 class="group-title"><img src="${esc(s.img)}" alt="" />${esc(nm(s))}<span>${list.length}</span></h3>
+      return `<section class="group">
+        <h3 class="group-title"><a href="${secLink(s.id)}"><img src="${esc(src(s.img))}" alt="" />${esc(nm(s))}</a><span>${list.length}</span></h3>
         <div class="grid">${list.map(card).join("")}</div>
       </section>`;
     }).join("");
-    $("grid").innerHTML = html;
-    $("emptyMsg").hidden = total > 0;
+    empty.textContent = t("shop.empty"); empty.hidden = total > 0;
   }
 
   /* ---------- basket drawer ---------- */
@@ -232,7 +307,7 @@
       const img = productImg(p, oi);
       const line = o.price == null ? esc(t("ask")) : `${rs(o.price)} × ${fmt(cart[k])} = <b>${rs(o.price * cart[k])}</b>`;
       return `<li>
-        <span class="mini">${img ? `<img src="${esc(img)}" alt="" />` : p.emoji || "🛒"}</span>
+        <span class="mini">${img ? `<img src="${esc(src(img))}" alt="" />` : p.emoji || "🛒"}</span>
         <div class="meta"><b>${esc(nm(p))}</b><small>${esc(o.label)} · ${fmt(cart[k])} ${esc(unitName(o.unit))}</small><small class="lp">${line}</small></div>
         <div class="stepper sm"><button data-sub="${k}" aria-label="−">−</button><span>${fmt(cart[k])}</span><button data-add="${k}" aria-label="+">+</button></div>
         <button class="remove" data-remove="${k}" aria-label="Remove">✕</button>
@@ -269,8 +344,7 @@
     const s = e.target.closest("[data-sub]");
     const r = e.target.closest("[data-remove]");
     const op = e.target.closest("[data-opt]");
-    const sec = e.target.closest("[data-sec]");
-    const clr = e.target.closest("[data-clear]");
+    const ddBtn = e.target.closest("#shopBtn");
     const l = e.target.closest("[data-lang]");
     if (a) {
       const k = a.dataset.add;
@@ -281,16 +355,8 @@
     if (s) sub(s.dataset.sub);
     if (r) setQty(r.dataset.remove, 0);
     if (op) { chosen[op.dataset.opt] = +op.dataset.i; renderGrid(); }
-    if (sec) {
-      const id = sec.dataset.sec;
-      if (openSecs.has(id)) openSecs.delete(id); else openSecs.add(id);
-      renderSections(); renderGrid();
-      if (openSecs.has(id) && sec.classList.contains("sec")) {
-        const el = document.getElementById("sec-" + id);
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    }
-    if (clr) { openSecs.clear(); renderSections(); renderGrid(); }
+    if (ddBtn) setDropdown($("shopMenu").hidden);
+    else if (!e.target.closest("#shopMenu")) setDropdown(false);
     if (l) {
       lang = l.dataset.lang;
       try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
@@ -298,13 +364,19 @@
     }
   });
 
-  $("search").addEventListener("input", (e) => { query = e.target.value; renderGrid(); });
+  $("search").addEventListener("input", (e) => {
+    query = e.target.value;
+    const u = new URL(location.href);
+    if (query.trim()) u.searchParams.set("q", query.trim()); else u.searchParams.delete("q");
+    history.replaceState(null, "", u);
+    renderGrid();
+  });
   $("basketBtn").addEventListener("click", openDrawer);
   $("basketBtn2").addEventListener("click", openDrawer);
   $("closeDrawer").addEventListener("click", closeDrawer);
   $("overlay").addEventListener("click", closeDrawer);
   $("startShopping").addEventListener("click", closeDrawer);
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeDrawer(); setDropdown(false); } });
 
   /* ---------- send order on WhatsApp ----------
      Item names go in English plus the customer's chosen language. */
